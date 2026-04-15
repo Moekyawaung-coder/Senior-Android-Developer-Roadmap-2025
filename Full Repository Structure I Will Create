@@ -1,0 +1,20 @@
+```
+android-senior-developer-roadmap/
+├── README.md                 ← Stunning visual roadmap + your photo
+├── ROADMAP.md
+├── progress-tracker.md
+├── projects/
+│   ├── 01-modular-clean-architecture/
+│   ├── 02-jetpack-compose-design-system/
+│   ├── 03-kotlin-multiplatform-app/
+│   ├── 04-performance-optimization-mastery/
+│   ├── 05-advanced-testing-suite/
+│   └── 06-senior-capstone-project/
+├── diagrams/
+│   └── senior-roadmap-2025-moekyawaung.svg
+├── resources/
+│   ├── books.md
+│   ├── talks.md
+│   └── best-practices.md
+└── .github/workflows/        ← Auto-update progress badge
+```
